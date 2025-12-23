@@ -1,0 +1,2 @@
+## Wiki Intro
+Welcome to the Wiki Page for the Cecil Libraries Tester called ANSI Utilities Tester. This is the tester that ships with the Cecil Library; Cecil ANSI Utilities, and is also shipped with Cecil Testers. This Wiki will be split into 3 sections; Documentation, FAQ, and Licensing and Attributions. You are currently on the Homepage of the Wiki.
